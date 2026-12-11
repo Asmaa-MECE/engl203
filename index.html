@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Evergreen English – ENGL 203 Study Hub</title>
+<meta name="claude:search" content="A light, green-themed study site for an ENGL 203 academic writing exam. It has searchable vocabulary sheets by topic, linking words, APA in-text citation rules, a model body paragraph, a practice rewrite exercise and an 8-question quiz. Also known as a study guide or flashcard-style revision page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Instrument+Sans:wght@400;600&display=swap">
+<style>
+:root{--bg:#f0f5ec;--sf:#fff;--ink:#16261c;--mut:#506458;--leaf:#2c6a44;--fern:#d3e6d1;--hi:#dcec9c;--ln:#d0dccb;--ok:#2c6a44;--no:#a33a2a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1913;--sf:#17251c;--ink:#e5efe3;--mut:#9ab0a0;--leaf:#8fd1a1;--fern:#233a2a;--hi:#41602a;--ln:#2a3e31;--ok:#8fd1a1;--no:#f09a8a}}
+:root[data-theme=dark]{--bg:#0f1913;--sf:#17251c;--ink:#e5efe3;--mut:#9ab0a0;--leaf:#8fd1a1;--fern:#233a2a;--hi:#41602a;--ln:#2a3e31;--ok:#8fd1a1;--no:#f09a8a}
+html{scroll-behavior:smooth;scroll-padding-top:calc(60px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Instrument Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(1.6rem,4vw,2.2rem);margin-top:0}
+h3{font-size:1.15rem;margin:1.4em 0 .4em}
+header.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--ln);padding:calc(env(safe-area-inset-top,0px) + 8px) 16px 8px;display:flex;gap:6px;align-items:center;overflow-x:auto}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.nav a,.nav button{white-space:nowrap;color:var(--ink);text-decoration:none;padding:6px 12px;border-radius:99px;font:inherit;font-size:.92rem}
+.nav a:hover,.nav button:hover{background:var(--fern)}
+.nav b{font-family:Fraunces,serif;color:var(--leaf);margin-right:auto;padding-right:12px}
+.nav button{background:none;border:1px solid var(--ln);cursor:pointer}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--leaf);outline-offset:2px}
+.w{max-width:920px;margin:0 auto;padding:0 18px}
+.hero{padding:clamp(48px,10vw,110px) 0 40px}
+.hero h1{font-size:clamp(2.3rem,7vw,4.4rem);max-width:13em;font-weight:700}
+.hero p{max-width:34em;color:var(--mut);font-size:1.1rem}
+.swap{font-family:Fraunces,serif;font-size:clamp(1.6rem,5vw,2.8rem);margin:.6em 0;display:flex;gap:.5em;flex-wrap:wrap;align-items:baseline;transition:opacity .35s}
+.swap.f{opacity:0}
+.swap del{color:var(--mut);text-decoration-thickness:3px}
+.swap ins{text-decoration:none;background:var(--hi);padding:0 .25em;border-radius:6px;font-weight:700}
+section{padding:44px 0;border-top:1px solid var(--ln)}
+.sub{color:var(--mut);max-width:40em}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.pills button{font:inherit;font-size:.9rem;border:1px solid var(--ln);background:var(--sf);color:var(--ink);padding:6px 14px;border-radius:99px;cursor:pointer}
+.pills button[aria-pressed=true]{background:var(--leaf);border-color:var(--leaf);color:var(--bg)}
+input[type=search]{width:100%;font:inherit;padding:11px 14px;border-radius:10px;border:1px solid var(--ln);background:var(--sf);color:var(--ink)}
+.tw{overflow-x:auto;margin:14px 0;border:1px solid var(--ln);border-radius:10px;background:var(--sf)}
+table{border-collapse:collapse;width:100%;min-width:420px}
+th,td{text-align:left;padding:9px 14px;border-bottom:1px solid var(--ln);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{background:var(--fern);font-weight:600}
+td:first-child{color:var(--mut)}
+td:nth-child(2){font-weight:600}
+ul.ex{padding-left:1.2em}
+ul.ex li{margin:.3em 0}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips span{background:var(--sf);border:1px solid var(--ln);padding:3px 12px;border-radius:99px;font-size:.95rem}
+.para{background:var(--sf);border-left:5px solid var(--leaf);padding:18px 22px;border-radius:0 10px 10px 0;font-family:Fraunces,Georgia,serif;line-height:1.8}
+mark{background:var(--hi);color:inherit;border-radius:4px;padding:0 3px}
+details{background:var(--sf);border:1px solid var(--ln);border-radius:10px;padding:10px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+details p{margin:.5em 0 0;color:var(--leaf);font-weight:600}
+fieldset{border:1px solid var(--ln);border-radius:10px;background:var(--sf);margin:12px 0;padding:12px 18px}
+legend{font-weight:600;padding:0 6px}
+fieldset label{display:block;padding:4px 8px;border-radius:6px;cursor:pointer}
+label.ok{background:var(--fern);color:var(--ok);font-weight:600}
+label.no{color:var(--no);text-decoration:line-through}
+.btn{font:inherit;font-weight:600;background:var(--leaf);color:var(--bg);border:0;border-radius:10px;padding:10px 22px;cursor:pointer}
+#score{margin-left:14px;font-weight:600}
+ol.plan{padding-left:1.2em}
+footer{padding:36px 0 48px;color:var(--mut);font-size:.9rem;border-top:1px solid var(--ln)}
+@media(prefers-reduced-motion:reduce){.swap{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="nav">
+<b>Evergreen English</b>
+<a href="#vocab">Vocabulary</a><a href="#link">Linking words</a><a href="#apa">APA</a><a href="#model">Model</a><a href="#practice">Practice</a><a href="#quiz">Quiz</a>
+<button id="th" aria-label="Toggle dark mode">Dark mode</button>
+</header>
+<main class="w">
+<div class="hero">
+<h1>Trade plain words for precise ones.</h1>
+<div class="swap" id="sw" aria-live="off"><del>good</del><ins>beneficial</ins></div>
+<p>A light study hub for your ENGL 203 academic writing exam: topic vocabulary, linking words, APA citations and practice, all in one small page.</p>
+</div>
+
+<section id="vocab">
+<h2>Vocabulary sheets</h2>
+<p class="sub">Learn 10–15 useful words per topic and use them in full sentences. Accuracy beats complexity.</p>
+<input type="search" id="q" placeholder="Search every sheet, e.g. “problem” or “renewable”" aria-label="Search vocabulary">
+<div class="pills" id="pills"></div>
+<div id="vout"></div>
+</section>
+
+<section id="link">
+<h2>Linking words</h2>
+<p class="sub">Memorize 2–3 from each group. They help the examiner follow your argument.</p>
+<div id="lw"></div>
+</section>
+
+<section id="apa">
+<h2>APA in-text citations</h2>
+<p class="sub">Two styles: narrative (author first) and parenthetical (author and year at the end). Alternate between them.</p>
+<div class="tw"><table><thead><tr><th>Source</th><th>Beginning</th><th>End</th></tr></thead><tbody id="at"></tbody></table></div>
+<ul class="ex">
+<li>Two authors: use <b>and</b> at the beginning, <b>&amp;</b> inside parentheses.</li>
+<li>Several sources in one set of brackets: separate with semicolons and order alphabetically.</li>
+<li>Quotations are not allowed in the exam. Paraphrase by changing structure and wording, not by swapping one word. For example, “Children have difficulty remembering homework” becomes “Students often struggle to recall their assignments.”</li>
+</ul>
+</section>
+
+<section id="model">
+<h2>Model body paragraph</h2>
+<p class="sub">Idea, example, evidence, explanation, recommendation.</p>
+<p class="para"><mark>Firstly</mark>, children with ADHD often experience difficulties with attention and organization in the classroom. <mark>One of the main challenges</mark> is their inability to manage school tasks effectively. <mark>For example</mark>, some students may forget their homework or struggle to follow instructions during lessons. <mark>According to Lasky (2006)</mark>, students with ADHD frequently experience problems with memory, organization, and remembering assignments. <mark>This indicates that</mark> these difficulties can negatively affect their academic performance. <mark>Therefore</mark>, teachers should provide additional guidance and support to help these students succeed.</p>
+<h3>Sentence patterns</h3>
+<ul class="ex">
+<li>One of the main factors contributing to … is …</li>
+<li>Another significant factor is …</li>
+<li>A clear example of this can be seen when …</li>
+<li>This can eventually lead to …</li>
+<li>It is worth noting that …</li>
+<li>It is essential for schools, governments or parents to …</li>
+</ul>
+</section>
+
+<section id="practice">
+<h2>Upgrade your vocabulary</h2>
+<p class="sub">Rewrite each sentence with academic vocabulary, then check your version.</p>
+<div id="pr"></div>
+<h3>Five-day plan</h3>
+<ol class="plan">
+<li>Medical and lifestyle</li><li>Engineering and technology</li><li>Education and society</li><li>Environment and business</li><li>Universal vocabulary and sentence rewriting</li>
+</ol>
+</section>
+
+<section id="quiz">
+<h2>Vocabulary and APA quiz</h2>
+<div id="qz"></div>
+<button class="btn" id="chk">Check my answers</button><span id="score" role="status"></span>
+</section>
+</main>
+<footer><div class="w">Built as one small file: no images, no trackers, no external scripts. Dark mode is available because dark screens use less power on many displays. Sheets show the 10 most useful pairs per topic.</div></footer>
+
+<script>
+const S=[
+["Medical","Sick=Ill, unwell, affected\nDisease=Illness, medical condition, disorder\nTreatment=Therapy, medical intervention\nMedicine=Medication, pharmaceutical treatment\nDoctor=Physician, medical professional\nPrevent=Avoid, reduce the risk of\nSerious=Severe, critical\nOld people=Older adults, elderly individuals\nHealth problems=Medical complications\nImprove health=Enhance well-being","Early diagnosis can prevent serious complications.\nRegular physical activity contributes to overall well-being."],
+["Engineering","Build=Construct, develop, manufacture\nMake=Produce, fabricate, generate\nFix=Repair, maintain, troubleshoot\nImprove=Optimize, enhance, upgrade\nStrong=Durable, robust, resilient\nProblem=Technical issue, malfunction\nBreak=Fail, malfunction, deteriorate\nSave energy=Reduce energy consumption\nHuman work=Manual labor\nAutomatic=Automated, self-operating","Automation reduces the need for repetitive manual labor.\nRegular maintenance prevents equipment failure."],
+["Lifestyle","Eat well=Maintain a balanced diet\nExercise=Engage in physical activity\nStress=Psychological pressure\nTired=Exhausted, fatigued\nBad habits=Unhealthy behaviors\nFree time=Leisure time\nRelax=Unwind, relieve stress\nManage time=Organize daily responsibilities\nImprove life=Enhance quality of life\nLive longer=Increase life expectancy","Excessive screen time can negatively affect sleep quality.\nEffective time management improves daily productivity."],
+["Education","Learn=Acquire knowledge, gain understanding\nTeach=Educate, instruct\nStudy=Examine, investigate, review\nSkills=Competencies, abilities\nImprove grades=Enhance academic performance\nHelp students=Support learners\nRemember=Retain information\nExams=Academic assessments\nOnline classes=Digital learning\nGroup work=Collaborative learning","Interactive learning enhances student engagement.\nTechnology facilitates access to educational resources."],
+["Environment","Pollution=Environmental contamination\nClean energy=Renewable energy\nSave nature=Protect the environment\nGlobal warming=Climate change, global heating\nCut down trees=Deforestation\nAnimals and plants=Wildlife and biodiversity\nHarm the environment=Damage ecosystems\nReduce pollution=Minimize emissions\nShortage of water=Water scarcity\nClean up=Restore, rehabilitate","Renewable energy contributes to sustainable development.\nDeforestation leads to the loss of biodiversity."],
+["Technology","New technology=Technological advancement\nComputer programs=Software applications\nFind information=Retrieve information\nMake things easier=Simplify processes\nDo work automatically=Automate tasks\nOnline safety=Cybersecurity\nPersonal information=Private data\nChange society=Transform society\nWrong information=Misinformation, inaccurate information\nDigital skills=Technological competencies","Artificial intelligence has transformed various industries.\nCybersecurity has become a major concern in the digital age."],
+["Society","People=Individuals, members of society\nPoor people=Low-income individuals\nUnfair=Inequitable, unjust\nCrime=Criminal activity\nPoverty=Financial hardship\nSocial problems=Societal challenges\nDifferent cultures=Cultural diversity\nIncrease awareness=Raise public awareness\nYoung people=Youth, younger generations\nImprove society=Promote social progress","Social inequality remains a significant challenge in many societies.\nEqual opportunities contribute to a more inclusive society."],
+["Business","Money=Financial resources, capital\nJob=Employment, occupation\nWorkers=Employees, workforce\nMake money=Generate revenue\nSave money=Reduce expenses\nCheap=Affordable, inexpensive\nGrow=Expand, develop\nCustomers=Consumers, clients\nSuccessful=Profitable, effective\nImprove productivity=Enhance operational efficiency","Entrepreneurship contributes to economic development.\nEffective management improves organizational performance."],
+["Universal","Very important=Essential, crucial, vital\nVery bad=Extremely harmful, detrimental\nVery good=Highly beneficial, advantageous\nA lot of=Numerous, considerable\nBig effect=Significant impact\nGet worse=Deteriorate, decline\nShow=Demonstrate, indicate\nNeed=Require, necessitate\nUse=Utilize, employ\nHelp=Assist, facilitate\nCause=Lead to, result in\nDeal with=Address, tackle\nMake sure=Ensure",""],
+["Essay verbs","People say=People argue\nResearch says=Research indicates\nThe article talks about=The article discusses\nThis helps=This facilitates\nThis makes better=This enhances\nThis proves=This demonstrates\nThis shows=This highlights\nPeople face=Individuals encounter\nWe should=It is recommended that",""]
+].map(([n,r,e])=>({n,r:r.split("\n").map(x=>x.split("=")),e:e?e.split("\n"):[]}));
+const $=id=>document.getElementById(id);
+let cur=0;
+function tbl(rows,withSheet){return '<div class="tw"><table><thead><tr><th>Basic</th><th>Academic</th>'+(withSheet?'<th>Sheet</th>':'')+'</tr></thead><tbody>'+rows.map(r=>'<tr><td>'+r[0]+'</td><td>'+r[1]+'</td>'+(withSheet?'<td>'+r[2]+'</td>':'')+'</tr>').join('')+'</tbody></table></div>'}
+function draw(){
+ const q=$('q').value.trim().toLowerCase();
+ $('pills').innerHTML=S.map((s,i)=>'<button aria-pressed="'+(!q&&i===cur)+'" data-i="'+i+'">'+s.n+'</button>').join('');
+ if(q){const m=[];S.forEach(s=>s.r.forEach(r=>{if((r[0]+' '+r[1]).toLowerCase().includes(q))m.push([r[0],r[1],s.n])}));
+  $('vout').innerHTML=m.length?tbl(m,1):'<p>No match yet. Try a shorter word.</p>';return}
+ const s=S[cur];
+ $('vout').innerHTML=tbl(s.r)+(s.e.length?'<h3>Useful expressions</h3><ul class="ex">'+s.e.map(x=>'<li>'+x+'</li>').join('')+'</ul>':'');
+}
+$('pills').onclick=e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.i;$('q').value='';draw()}};
+$('q').oninput=draw;draw();
+
+const L=[["Starting paragraphs","Firstly; Secondly; Thirdly; Finally; First and foremost; To begin with"],["Adding information","Furthermore; Moreover; Additionally; In addition; Besides"],["Giving examples","For example; For instance; Such as; To illustrate"],["Results","Therefore; Consequently; As a result; Thus; Hence; For this reason"],["Contrast","However; Nevertheless; Although; Despite this; On the other hand; In contrast"],["Similarity","Similarly; Likewise; In the same way; Both … and"],["Explaining evidence","This indicates that…; This suggests that…; This demonstrates that…; This highlights the importance of…; This can lead to…"],["Concluding","In conclusion; To conclude; To sum up; Overall; All things considered"],["Recommending","It is essential to…; Schools should consider…; It is recommended that…; More efforts should be made to…"]];
+$('lw').innerHTML=L.map(([t,w])=>'<h3>'+t+'</h3><div class="chips">'+w.split("; ").map(x=>'<span>'+x+'</span>').join('')+'</div>').join('');
+
+const A=[["One author","According to Lasky (2006), …","… (Lasky, 2006)."],["Two authors","According to Biederman and Faraone (1990), …","… (Biederman &amp; Faraone, 1990)."],["Three or more","According to Smith et al. (2020), …","… (Smith et al., 2020)."],["Several sources","Not used","… (Lasky, 2006; Martin, 2007; Tannock, 2007)."],["Organization","According to the World Health Organization (2023), …","… (World Health Organization, 2023)."],["No year","According to Smith (n.d.), …","… (Smith, n.d.)."]];
+$('at').innerHTML=A.map(r=>'<tr><td>'+r[0]+'</td><td>'+r[1]+'</td><td>'+r[2]+'</td></tr>').join('');
+
+const P=[["Technology makes people’s lives better.","Technological advancements enhance individuals’ quality of life."],["Many students have problems with studying.","Numerous learners encounter challenges when reviewing and retaining information."],["Pollution is very bad for human health.","Environmental contamination is detrimental to public health."],["Exercise helps people stay healthy.","Regular physical activity helps individuals maintain good health."],["AI changes the way businesses work.","Artificial intelligence transforms the way enterprises operate."]];
+$('pr').innerHTML=P.map((p,i)=>'<details><summary>'+(i+1)+'. '+p[0]+'</summary><p>'+p[1]+'</p></details>').join('');
+
+const Q=[["Which citation is correct for two authors at the end of a sentence?",["(Smith and Brown, 2020)","(Smith & Brown, 2020)","(Smith et al., 2020)"],1],["Choose the best academic synonym for “important”.",["Numerous","Crucial","Harmful"],1],["Which linking word introduces a consequence?",["For instance","Similarly","Consequently"],2],["Complete: According to Martin ___, children may struggle socially.",["(2007)","[2007]","(Martin, 2007)"],0],["Which phrase is best for explaining research evidence?",["This indicates that…","For example…","Firstly…"],0],["Choose the best synonym for “numerous”.",["Difficult","Many","Negative"],1],["How do you cite three or more authors in APA 7?",["Write all surnames","First author + et al.","First author + and others"],1],["Which phrase is best for introducing a conclusion?",["Furthermore","In contrast","To sum up"],2]];
+$('qz').innerHTML=Q.map((q,i)=>'<fieldset><legend>'+(i+1)+'. '+q[0].replace(/&/g,'&amp;')+'</legend>'+q[1].map((o,j)=>'<label><input type="radio" name="q'+i+'" value="'+j+'"> '+o.replace(/&/g,'&amp;')+'</label>').join('')+'</fieldset>').join('');
+$('chk').onclick=()=>{let s=0;Q.forEach((q,i)=>{const f=document.querySelectorAll('input[name=q'+i+']');f.forEach((r,j)=>{const l=r.parentNode;l.className='';if(j===q[2])l.className='ok';else if(r.checked)l.className='no';if(r.checked&&j===q[2])s++})});$('score').textContent='Score: '+s+' / '+Q.length};
+
+const W=[["good","beneficial"],["bad","detrimental"],["important","crucial"],["many","numerous"],["show","demonstrate"],["problem","challenge"],["help","facilitate"]];
+let wi=0;
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{const s=$('sw');s.classList.add('f');setTimeout(()=>{wi=(wi+1)%W.length;s.innerHTML='<del>'+W[wi][0]+'</del><ins>'+W[wi][1]+'</ins>';s.classList.remove('f')},350)},2800);
+
+$('th').onclick=()=>{const r=document.documentElement,d=getComputedStyle(r).getPropertyValue('--bg').trim()==='#0f1913';r.dataset.theme=d?'light':'dark'};
+</script>
+</body>
+</html>
