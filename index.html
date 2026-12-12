@@ -64,6 +64,14 @@ ol.plan{padding-left:1.2em}
 footer{padding:36px 0 48px;color:var(--mut);font-size:.9rem;border-top:1px solid var(--ln)}
 @media(prefers-reduced-motion:reduce){.swap{transition:none}html{scroll-behavior:auto}}
 </style>
+
+<!-- in <head>, after your </style> -->
+<link rel="stylesheet" href="essays.css">
+
+
+<!-- in <head>, after <link rel="stylesheet" href="essays.css"> -->
+<link rel="stylesheet" href="templates.css">
+
 </head>
 <body>
 <header class="nav">
@@ -182,5 +190,10 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{cons
 
 $('th').onclick=()=>{const r=document.documentElement,d=getComputedStyle(r).getPropertyValue('--bg').trim()==='#0f1913';r.dataset.theme=d?'light':'dark'};
 </script>
+<!-- just before </body>, after your existing <script> -->
+<script src="essays.js"></script>
+
+<!-- before </body>, after <script src="essays.js"></script> -->
+<script src="templates.js"></script>
 </body>
 </html>

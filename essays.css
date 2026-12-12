@@ -1,0 +1,18 @@
+/* Sample Essays section: uses the site's existing colour variables */
+#essays .tools{display:flex;flex-wrap:wrap;gap:8px 20px;margin:4px 0 18px;font-size:.92rem}
+#essays .tools label{display:inline-flex;align-items:center;gap:8px;cursor:pointer}
+#essays .tools input{accent-color:var(--leaf);width:18px;height:18px}
+#essays .meta{color:var(--mut);font-size:.9rem;margin:0 0 14px}
+#essays .doc{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:clamp(16px,4vw,32px)}
+#essays .doc h3{font-size:clamp(1.3rem,3.5vw,1.7rem);margin:0 0 .8em}
+#essays .blk{margin:0 0 1.3em}
+#essays .blk:last-child{margin-bottom:0}
+#essays .tag{display:inline-block;font-size:.75rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--leaf);background:var(--fern);padding:2px 10px;border-radius:99px;margin-bottom:6px}
+#essays .blk p{margin:0;font-family:Fraunces,Georgia,serif;line-height:1.85}
+#essays .blk strong{font-weight:700}
+#essays .lk{background:var(--hi);color:inherit;border-radius:4px;padding:0 3px}
+#essays .ct{border-bottom:2px solid var(--leaf);padding-bottom:1px}
+#essays .plan{margin-top:18px}
+#essays details.how ul{margin:.6em 0 0;padding-left:1.2em;color:var(--ink)}
+#essays details.how li{margin:.25em 0}
+@media print{#essays .tools,#essays .pills{display:none}}
